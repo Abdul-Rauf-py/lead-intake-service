@@ -14,9 +14,6 @@ def get_todo(todo_id):
         print("Could not reach the server.")
         return None
 
-# print(get_todo(1))
-# print(get_todo(99999))
-
 def get_todos_for_user(user_id):
     try:
         response = requests.get(f"https://jsonplaceholder.typicode.com/todos?userId={user_id}", timeout = 10)
@@ -77,11 +74,7 @@ if __name__ == "__main__":
         completed , pending = result
         print(f"{completed} completed , {pending} pending")
 
-    # Day 1: GET requests, status codes, JSON
-
     print(create_todo("do work" , 1))
-
-    # Day 2: POST requests, status codes
 
     token = os.getenv("API_TOKEN")
     if token is not None:
