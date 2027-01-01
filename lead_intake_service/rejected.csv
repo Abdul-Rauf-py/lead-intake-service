@@ -1,0 +1,6 @@
+name,email,phone,city,message,reason
+Sara Khan,sara@@mail.com,03111234567,Karachi,Pricing?,invalid email
+,noname@mail.com,03221234567,Multan,Call me,missing name
+Usman Ahmed,usman@mail.com,12345,Gujranwala,Demo please,invalid phone
+Ali Raza,ali.raza@gmail.com,03001234567,Lahore,Asked twice,duplicate
+Hina Malik,hina@mail,03331234567,Islamabad,Hello,invalid email
